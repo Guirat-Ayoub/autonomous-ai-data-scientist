@@ -1,0 +1,33 @@
+# Virtual environment
+venv/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.Python
+
+# Environment variables / secrets
+.env
+
+# Data
+data/
+rag_sources/
+
+# MLflow
+mlruns/
+mlflow.db
+
+# RAG vector store
+rag_store/
+
+# Jupyter/notebook checkpoints
+.ipynb_checkpoints/
+
+# OS-specific
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
